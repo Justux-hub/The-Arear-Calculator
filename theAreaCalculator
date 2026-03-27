@@ -1,0 +1,14 @@
+// Global variable
+let unit = "sq ft";
+
+// Arrow function (concise body)
+const calculateArea = (length, width) => length * width;
+
+// Calling the function
+let area1 = calculateArea(10, 5);
+
+// Combining with unit
+let result = `${area1} ${unit}`;
+
+// Correct logging
+console.log(result);
